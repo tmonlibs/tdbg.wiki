@@ -1,4 +1,4 @@
-0. External shell will be created as separate utility in Lua, let's name it `tdbg` which will use Tarantool as mere Lua interpreter, and for access to internal structures and modules. That's why
+0. External shell will be created as separate utility in Lua, let's name it `tdbg` which will use Tarantool as mere Lua interpreter, and for access to internal structures and modules. That's why go- or python-based solution will not fly here.
 
 1. Integrate debugger support commands 'break', 'cont', 'watch', etc. (Borrow from Tarantool `luadebug.lua`)
 2. All the useful goodies expected from REPL:
