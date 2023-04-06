@@ -9,7 +9,9 @@ Entering Lua data similar to Tarantool console.
 Nested resultant data is serialized in `Lua`, `JSON`, `YAML` formats;
 
 Change to `SQL` mode via `\set mode sql` or `\set language sql`;
-Change to the debugging mode via `run` or `continue` commands (or `\run`/`\cont` for consistency matter)
+
+Change to the debugging mode via `run` or `continue` commands (or `\run`/`\cont` for consistency matter);
+
 Tabulated mode for streaming resultant data is activated via `\set output table`, but default it's `\set output lua`;
 
 All defaults could be changed via config file `.tdbg.profile`, which is using simple INI/TOML format.
